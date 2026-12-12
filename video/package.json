@@ -1,0 +1,15 @@
+{
+  "name": "porchlight-video",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Director and capture for the Porchlight demo video. Kept out of the repo workspaces on purpose.",
+  "type": "module",
+  "scripts": {
+    "fps": "node director.mjs fps",
+    "shoot": "node director.mjs shoot",
+    "shot": "node director.mjs shot"
+  },
+  "dependencies": {
+    "playwright": "1.63.0"
+  }
+}

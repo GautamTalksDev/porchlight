@@ -1,0 +1,168 @@
+{
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "max_total_seconds": 90,
+  "voice": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.55,
+    "similarity_boost": 0.75,
+    "style": 0.12
+  },
+  "segments": [
+    {
+      "shot": 1,
+      "caption": null,
+      "narration": "When the grid goes dark, the porch lights stay on."
+    },
+    {
+      "shot": 2,
+      "caption": "May 21, 2022: over half of Ottawa loses power",
+      "narration": "In 2022, a derecho left more than half of Ottawa without power, and with it the phones, the internet and the outage map.",
+      "fast": [
+        [
+          1.5,
+          13.3,
+          2.3
+        ]
+      ],
+      "zoom_boxes": {
+        "the city": [
+          1080,
+          520,
+          400,
+          400
+        ]
+      }
+    },
+    {
+      "phone": "beacon-hardware.mp4",
+      "start": 1.0,
+      "seconds": [
+        3,
+        5.5
+      ],
+      "fit": "blur",
+      "caption": "One button. No app, no internet, no signal.",
+      "narration": "Porchlight is an emergency network that neighbours run themselves. This is Margaret's beacon."
+    },
+    {
+      "shot": 3,
+      "caption": "One button. No app, no internet, no signal.",
+      "narration": "She presses one button. The beacon signs the call and sends it over Bluetooth to a neighbour's laptop.",
+      "from_mark": "call arrived",
+      "lead": 2.5,
+      "add_zooms": [
+        {
+          "mark": "call arrived",
+          "after": 0.3,
+          "until_end": true,
+          "box": [
+            570,
+            120,
+            1410,
+            520
+          ],
+          "scale": 1.4,
+          "label": "street and the call"
+        }
+      ]
+    },
+    {
+      "shot": 4,
+      "caption": "Her buddy hears it first, offline",
+      "narration": "Her buddy hears it first, with no internet at all, and taps On my way.",
+      "in": 0.9
+    },
+    {
+      "shot": 6,
+      "caption": "The street held her call through the outage",
+      "narration": "The street holds her call through the outage. When the link returns, City Hall receives everything, verified, and replays the route her call took.",
+      "compress_waits": true,
+      "in": 1.6,
+      "fast": [
+        [
+          15.6,
+          19.6,
+          1.35
+        ]
+      ]
+    },
+    {
+      "shot": 7,
+      "caption": "Gemini suggests who to reach first. A person decides.",
+      "narration": "Gemini suggests who to reach first. A coordinator decides.",
+      "in": 1.0
+    },
+    {
+      "phone": "voice-call.mp4",
+      "optional": true,
+      "caption": "It calls her, in English or French",
+      "narration": null,
+      "seconds": [
+        6,
+        8
+      ],
+      "zoom": {
+        "scale": 1.4,
+        "center": [
+          0.5,
+          0.55
+        ]
+      }
+    },
+    {
+      "shot": 8,
+      "caption": "If she falls and cannot press, the beacon calls for her",
+      "narration": "If she falls and cannot press, the beacon calls for her.",
+      "from_mark": "fall arrived",
+      "lead": 1.5
+    },
+    {
+      "shot": 9,
+      "caption": "Lights out at a home that needs power moves her up the list",
+      "narration": "If her lights go out, and her home needs power, she moves up the list.",
+      "compress_waits": true,
+      "in": 1.0
+    },
+    {
+      "shot": 10,
+      "caption": "The City can speak back to a street with no internet",
+      "narration": "A coordinator writes one notice and drafts the French. The City can speak back, in English and French, to a street with no internet.",
+      "compress_waits": true,
+      "shrink_first": true,
+      "in": 1.4,
+      "fast": [
+        [
+          4.6,
+          11.3,
+          3.5
+        ],
+        [
+          24.2,
+          29.4,
+          1.8
+        ]
+      ]
+    },
+    {
+      "shot": 11,
+      "caption": "Porchlight. leavethelighton.casa",
+      "narration": "Porchlight. Neighbours first, and the City right behind.",
+      "fade_out": 1.2,
+      "in": 0.4,
+      "fast": [
+        [
+          0.7,
+          11.5,
+          2.4
+        ]
+      ],
+      "tighten": false,
+      "min_seconds": 9
+    }
+  ]
+}
